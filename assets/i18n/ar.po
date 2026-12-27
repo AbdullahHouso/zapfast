@@ -2037,6 +2037,10 @@ msgstr ""
 "تنزيلها، على هذا الكمبيوتر وعلى هاتفك. ستبقى الدردشة نفسها. لا يمكن التراجع "
 "عن ذلك."
 
+#: src/ui/dialogs.rs:1528
+msgid "Starred messages are kept."
+msgstr "ستبقى الرسائل المميزة بنجمة."
+
 #: src/ui/dialogs.rs:1530
 msgid "Clear chat?"
 msgstr "مسح الدردشة؟"
@@ -2271,6 +2275,16 @@ msgstr ""
 "سيؤدي هذا إلى إلغاء ربط الرقم على هذا الكمبيوتر وحذف دردشاته المحلية. تبقى "
 "الحسابات الأخرى."
 
+#: src/ui/dialogs.rs:2079
+msgid "Delete contact?"
+msgstr "حذف جهة الاتصال؟"
+
+#: src/ui/dialogs.rs:2082
+#, rust-format
+msgid ""
+"{name} is removed from your contacts here and on your phone. The chat stays."
+msgstr "ستُزال جهة اتصال {name} هنا وعلى هاتفك. ستبقى الدردشة."
+
 #: src/ui/dialogs.rs:2082
 msgid "Reset the invite link?"
 msgstr "إعادة تعيين رابط الدعوة؟"
@@ -2429,6 +2443,10 @@ msgstr ""
 #: src/ui/locations.rs:76
 msgid "That is not a location."
 msgstr "هذا ليس موقعًا."
+
+#: src/ui/settings.rs:68
+msgid "Checking…"
+msgstr "جارٍ التحقق…"
 
 #: src/ui/settings.rs:269
 msgid "Back (Esc)"
@@ -2777,6 +2795,14 @@ msgstr "التحقق من التحديثات"
 msgid "Asks GitHub once a day, sending only the ZapFast version."
 msgstr "يسأل GitHub مرة يوميًا، ولا يرسل سوى إصدار ZapFast."
 
+#: src/ui/settings.rs:866
+msgid "Check for updates now"
+msgstr "التحقق من وجود تحديثات الآن"
+
+#: src/ui/settings.rs:870
+msgid "Check now"
+msgstr "التحقق الآن"
+
 #: src/ui/settings.rs:836
 msgid "Download updates automatically"
 msgstr "تنزيل التحديثات تلقائيًا"
@@ -3075,7 +3101,7 @@ msgstr "التحديث إلى {version}"
 #: src/ui/settings.rs:2109
 msgctxt "tray icon"
 msgid "Colour"
-msgstr "اللون"
+msgstr "ملوّن"
 
 #: src/ui/settings.rs:2113
 msgctxt "tray icon"
@@ -4338,6 +4364,10 @@ msgstr "جرّب كلمة أخرى أو اختر يومًا مختلفًا."
 msgid "Only the newest {} matches are listed. Narrow the search or pick a day."
 msgstr "لا تُعرض سوى أحدث {} نتيجة. ضيّق البحث أو اختر يومًا."
 
+#: src/ui/pane.rs:390
+msgid "Show older matches"
+msgstr "عرض نتائج أقدم"
+
 #: src/ui/pane.rs:459
 msgid "Clear the day filter"
 msgstr "مسح تصفية اليوم"
@@ -4417,6 +4447,10 @@ msgstr "نسخ الرسائل المحددة"
 #: src/ui/keys.rs:1424
 msgid "Collapse or expand the chat list"
 msgstr "طي قائمة الدردشات أو توسيعها"
+
+#: src/ui/keys.rs:1521
+msgid "Bold or italic (with text selected in the message input)"
+msgstr "عريض أو مائل (عند تحديد نص في حقل الرسالة)"
 
 #: src/ui/keys.rs:1427
 msgid "Jump to the newest message (when the input is empty)"
@@ -5146,6 +5180,11 @@ msgstr "تعذّر تغيير اسمك: {error}"
 msgid "Could not change your About: {error}"
 msgstr "تعذّر تغيير نبذتك: {error}"
 
+#: src/backend/worker.rs:6035
+#, rust-format
+msgid "Could not delete contact: {error}"
+msgstr "تعذّر حذف جهة الاتصال: {error}"
+
 #: src/backend/worker.rs:7451
 #, rust-format
 msgid "Could not read part of the chat history: {error}"
@@ -5745,6 +5784,11 @@ msgstr "تعذّر إنشاء رسالة الحزمة"
 msgid "Could not add to favorites: {error}"
 msgstr "تعذّرت الإضافة إلى المفضلة: {error}"
 
+#: src/backend/worker/stickers.rs:805
+#, rust-format
+msgid "Could not remove from favorites: {error}"
+msgstr "تعذّرت الإزالة من المفضلة: {error}"
+
 #: src/backend/worker/stickers.rs:996
 msgid "This sticker pack is no longer available"
 msgstr "حزمة الملصقات هذه لم تعد متاحة"
@@ -5878,6 +5922,10 @@ msgstr "إضافة إلى جهات الاتصال"
 #: src/ui/info.rs:907
 msgid "Pin"
 msgstr "تثبيت"
+
+#: src/ui/info.rs:948
+msgid "Delete contact"
+msgstr "حذف جهة الاتصال"
 
 #: src/ui/info.rs:1155
 #, rust-format
